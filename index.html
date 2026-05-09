@@ -1,0 +1,333 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciasa Veil</title>
+
+  <style>
+    .harga{
+      color:#d98ca4;
+      font-size:20px;
+      font-weight:bold;
+      margin:10px 0;
+    }
+
+    .about{
+      margin-top:100px;
+      text-align:center;
+      padding:0 20px;
+    }
+
+    .about h2{
+      color:#c97c98;
+      margin-bottom:25px;
+      font-size:35px;
+    }
+
+    .about p{
+      max-width:700px;
+      margin:15px auto;
+      line-height:1.8;
+      font-size:18px;
+    }
+  </style>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:linear-gradient(to bottom, #fff7fb, #ffeef5);
+      color:#5c4b51;
+    }
+
+    .hero{
+      min-height:100vh;
+      padding:30px 80px;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .logo-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .logo-brand img{
+      width:55px;
+      height:55px;
+      border-radius:50%;
+      object-fit:cover;
+    }
+
+    .logo{
+      color:#d98ca4;
+      font-size:30px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:20px;
+      list-style:none;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#7d6670;
+      font-weight:bold;
+    }
+
+    .hero-content{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:50px;
+      margin-top:80px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      max-width:500px;
+    }
+
+    .hero-text h1{
+      font-size:55px;
+      color:#c97c98;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      line-height:1.7;
+      margin-bottom:25px;
+    }
+
+    button{
+      padding:14px 28px;
+      border:none;
+      border-radius:15px;
+      background:#f7bfd2;
+      color:#5c4b51;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(247,191,210,0.7);
+    }
+
+    button:hover{
+      transform:scale(1.05);
+    }
+
+    .hero-image img{
+      width:350px;
+      border-radius:30px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .products{
+      margin-top:100px;
+      text-align:center;
+    }
+
+    .products h2{
+      margin-bottom:40px;
+      color:#c97c98;
+      font-size:35px;
+    }
+
+    .product-list{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:220px;
+      padding:20px;
+      border-radius:25px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:18px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#b86b88;
+    }
+
+    .card p{
+      font-size:14px;
+    }
+
+    .card::before{
+      content:"✨";
+      position:absolute;
+      top:10px;
+      right:15px;
+      font-size:20px;
+    }
+
+    .contact{
+      text-align:center;
+      margin-top:100px;
+      padding-bottom:50px;
+    }
+
+    .contact h2{
+      color:#c97c98;
+      margin-bottom:20px;
+      font-size:35px;
+    }
+
+    .contact p{
+      margin:10px 0;
+      font-size:18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="hero">
+
+  <nav>
+    <div class="logo-brand">
+      <img src="logo.jpeg" alt="Logo Ciasa Veil">
+      <h2 class="logo">Ciasa Veil</h2>
+    </div>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Produk</a></li>
+      <li><a href="#">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-content">
+
+    <div class="hero-text">
+      <h1>Your Style, Your Confidence ✨</h1>
+
+      <p>
+        Hijab dan aksesoris cantik dengan warna lembut,
+        nyaman dipakai, dan cocok untuk menemani setiap
+        momen spesialmu.
+      </p>
+
+      <button>Shop Now</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="logo.jpeg" alt="Produk Ciasa Veil">
+    </div>
+
+  </div>
+
+  <section class="products">
+
+    <h2>Koleksi Terbaru ✨</h2>
+
+    <div class="product-list">
+
+      <div class="card">
+        <img src="produk1.jpeg" alt="">
+        <h3>Hijab Pasmina Kaos</h3>
+        <p class="harga">Rp40.000</p>
+        <p>Soft dan nyaman dipakai.</p>
+        <a href="https://wa.me/6288286869952" target="_blank">
+          <button>Beli Sekarang</button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="produk2.jpeg" alt="">
+        <h3>Hijab Segi Empat</h3>
+        <p class="harga">Rp35.000</p>
+        <p>Simple dan elegan.</p>
+        <a href="https://wa.me/6288286869952" target="_blank">
+          <button>Beli Sekarang</button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="produk3.jpeg" alt="">
+        <h3>Jepitan Hijab</h3>
+        <p class="harga">Rp10.000</p>
+        <p>Aksesoris manis untuk outfit kamu.</p>
+        <a href="https://wa.me/6288286869952" target="_blank">
+          <button>Beli Sekarang</button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="produk4.jpeg" alt="">
+        <h3>Aksesoris Lucu</h3>
+        <p class="harga">Rp15.000</p>
+        <p>Cocok dipakai sehari-hari.</p>
+        <a href="https://wa.me/6288286869952" target="_blank">
+          <button>Beli Sekarang</button>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Tentang Kami 🌸</h2>
+
+    <p>
+      Ciasa Veil hadir untuk menemani setiap perempuan
+      tampil lebih percaya diri dengan hijab dan aksesoris
+      yang nyaman, stylish, dan aesthetic.
+    </p>
+
+    <p>
+      Kami percaya bahwa setiap style memiliki cerita,
+      dan setiap perempuan berhak tampil cantik dengan
+      caranya sendiri ✨
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Kontak Kami 💌</h2>
+
+    <p>
+      <a href="https://wa.me/6288286869952" target="_blank">
+        Chat WhatsApp 💌
+      </a>
+    </p>
+
+    <p>Instagram: @ctra_a</p>
+    <p>TikTok: @ci1iaaa</p>
+  </section>
+
+</header>
+
+</body>
+</html>
+```
